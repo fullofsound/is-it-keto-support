@@ -12,10 +12,6 @@ Your food log, daily carb limit and the products you've scanned are stored on yo
 
 When you scan or type a barcode, the app sends only that barcode number to Open Food Facts (openfoodfacts.org), a free, open database of food products, to get the product's nutrition. No name, account or device identifier is sent with it. As with any website, their server can see the internet (IP) address the request came from. Open Food Facts' own privacy policy applies to their service.
 
-## Recipe photos
-
-When you open a recipe, the app downloads its photo from an online file host (Backblaze). The request is only for that photo and carries no name, account or food log. The host can see the IP address it came from.
-
 ## Nutrition label photos
 
 If you photograph a nutrition label, the text is read on your phone. The photo is not uploaded or stored.
